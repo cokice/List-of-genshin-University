@@ -26,7 +26,7 @@
    **例: 哈佛大学 www.原神大学.com**
 
 
-## 高校名单（2026-12-05 20:21 UTC+8）
+## 高校名单（2026-12-06 20:19 UTC+8）
 
 
 状态说明：
@@ -43,7 +43,6 @@
 | 网站 | 大学 | 状态 |
 | --- | --- | --- |
 | [北美奶龙理工学院.com](https://www.北美奶龙理工学院.com) | Rensselaer Polytechnic Institute (RPI) | :white_check_mark: Meta Refresh |
-| [加拿大原神大学.com](http://加拿大原神大学.com) | Simon Fraser University | :white_check_mark:  |
 | [universityofgenshin.ca](http://universityofgenshin.ca/) | University of Ottawa | :white_check_mark: Redirect 301 |
 | [加拿大原神大专.com](http://加拿大原神大专.com) | University of Ottawa | :white_check_mark: Redirect 301 |
 | [美国奶龙大学.com](http://www.美国奶龙大学.com) | University of Wisconsin-Madison | :white_check_mark: Redirect 301 |
@@ -61,6 +60,7 @@
 | [op.wiki](https://www.op.wiki) | 重庆邮电大学 | :white_check_mark: Redirect 301 |
 | [广东原神大学.com](https://广东原神大学.com) | 东莞理工学院 | :white_check_mark: Redirect 302 |
 | [美国原神学院.com](https://美国原神学院.com) | 俄亥俄州立大学 | :white_check_mark: Redirect 301 |
+| [www.gslzyz.cn](http://www.gslzyz.cn) | 甘肃省兰州第一中学 | :question: Connection error |
 | [原神.org](http://原神.org) | 广东药科大学 | :question: 526 |
 | [世界原神大学.com](http://世界原神大学.com) | 广西大学 | :white_check_mark: Redirect 301 |
 | [提瓦特工业大学.com](http://提瓦特工业大学.com) | 哈尔滨工业大学 | :white_check_mark: Redirect 301 |
@@ -120,6 +120,7 @@
 | [中国原神大学.com](http://中国原神大学.com) | 中国原神大学 | :white_check_mark: Redirect 301 |
 | [原神启动.com](https://www.原神启动.com) | 中南林业科技大学 | :white_check_mark: Redirect 301 |
 | [中原原神大学.top](https://中原原神大学.top) | 中原工学院 | :white_check_mark: Redirect 301 |
+| [加拿大原神大学.com](http://加拿大原神大学.com) | Simon Fraser University | :x: NXDOMAIN |
 | [genshin-birmingham.uk](http://genshin-birmingham.uk/) | University of Birmingham | :x: 404 |
 | [伯明翰大学原神学院.top](http://伯明翰大学原神学院.top/) | University of Birmingham | :x: 404 |
 | [universityofgenshin.com](http://www.universityofgenshin.com) | University of Melbourne | :x: NXDOMAIN |
@@ -164,7 +165,6 @@
 | [原神启动大学.top](http://www.原神启动大学.top) | 东华理工大学 | :x: NXDOMAIN |
 | [原神启动大学.com](https://原神启动大学.com/) | 东南大学 | :x: NXDOMAIN |
 | [seniorhigh.提瓦特超自然现象研究院.tech](http://www.seniorhigh.提瓦特超自然现象研究院.tech) | 福州第十中学 | :x: NXDOMAIN |
-| [www.gslzyz.cn](http://www.gslzyz.cn) | 甘肃省兰州第一中学 | :x: 404 |
 | [兰州原神中学.lolicon.xin](https://兰州原神中学.lolicon.xin) | 甘肃省兰州第一中学 | :x: NXDOMAIN |
 | [原神大专.com](http://www.原神大专.com) | 广东财贸职业学院 | :x: NXDOMAIN |
 | [广州原神大学.com](http://www.广州原神大学.com) | 广东技术师范大学 | :x: NXDOMAIN |
