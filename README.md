@@ -26,7 +26,7 @@
    **例: 哈佛大学 www.原神大学.com**
 
 
-## 高校名单（2026-12-06 20:19 UTC+8）
+## 高校名单（2026-12-07 21:56 UTC+8）
 
 
 状态说明：
@@ -60,7 +60,7 @@
 | [op.wiki](https://www.op.wiki) | 重庆邮电大学 | :white_check_mark: Redirect 301 |
 | [广东原神大学.com](https://广东原神大学.com) | 东莞理工学院 | :white_check_mark: Redirect 302 |
 | [美国原神学院.com](https://美国原神学院.com) | 俄亥俄州立大学 | :white_check_mark: Redirect 301 |
-| [www.gslzyz.cn](http://www.gslzyz.cn) | 甘肃省兰州第一中学 | :question: Connection error |
+| [www.gslzyz.cn](http://www.gslzyz.cn) | 甘肃省兰州第一中学 | :white_check_mark: Redirect 301 |
 | [原神.org](http://原神.org) | 广东药科大学 | :question: 526 |
 | [世界原神大学.com](http://世界原神大学.com) | 广西大学 | :white_check_mark: Redirect 301 |
 | [提瓦特工业大学.com](http://提瓦特工业大学.com) | 哈尔滨工业大学 | :white_check_mark: Redirect 301 |
@@ -105,7 +105,7 @@
 | [中国科学技术大学.com](http://中国科学技术大学.com) | 原神 | :white_check_mark:  |
 | [云原神.cn](http://云原神.cn) | 云南大学 | :white_check_mark: Redirect 301 |
 | [庆云顶.top](https://庆云顶.top) | 云南大学 | :white_check_mark: Redirect 301 |
-| [东方原神大学.com](https://www.东方原神大学.com) | 浙江大学 | :white_check_mark:  |
+| [东方原神大学.com](https://东方原神大学.com) | 浙江大学 | :white_check_mark:  |
 | [提瓦特科技大学.com](http://www.提瓦特科技大学.com) | 浙江科技学院 | :white_check_mark: Redirect 301 |
 | [浙江原神大学.com](http://www.浙江原神大学.com) | 浙江万里学院 | :white_check_mark: Redirect 301 |
 | [河南原神大学.com](https://河南原神大学.com) | 郑州轻工业大学 | :white_check_mark: Redirect 301 |
