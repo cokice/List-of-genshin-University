@@ -26,7 +26,7 @@
    **例: 哈佛大学 www.原神大学.com**
 
 
-## 高校名单（2026-12-08 22:45 UTC+8）
+## 高校名单（2026-12-10 01:06 UTC+8）
 
 
 状态说明：
@@ -111,7 +111,7 @@
 | [没空.玩绝区零玩的.online](http://没空.玩绝区零玩的.online) | 中国科学技术大学 | :white_check_mark: Redirect 301 |
 | [搜打撤.玩绝区零玩的.online](http://搜打撤.玩绝区零玩的.online) | 中国科学技术大学 | :white_check_mark: Redirect 301 |
 | [玩原神玩的.com](http://玩原神玩的.com) | 中国科学技术大学 | :white_check_mark: Redirect 301 |
-| [北京原神中学.top](https://www.北京原神中学.top) | 中国人民大学附属中学朝阳学校 | :white_check_mark: Redirect 301 |
+| [北京原神中学.top](https://www.北京原神中学.top) | 中国人民大学附属中学朝阳学校 | :question: Connection error |
 | [舞萌大学.world](https://www.舞萌大学.world) | 中国社会科学院大学 | :white_check_mark: Redirect 301 |
 | [中国原神大学.online](https://中国原神大学.online) | 中国社会科学院大学 | :white_check_mark: Redirect 301 |
 | [沈阳原神大学.hongbot.icu](http://沈阳原神大学.hongbot.icu) | 中国医科大学 | :white_check_mark: Redirect 301 |
