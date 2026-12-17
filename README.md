@@ -1,7 +1,7 @@
 # 原神高校联盟
 
 
-欢迎来到原神高校联盟项目！这个项目旨在收集和整理全国各地的原神相关高校名单（目前有315个高校）（其中80个有效），提供一个校园集聚地。
+欢迎来到原神高校联盟项目！这个项目旨在收集和整理全国各地的原神相关高校名单（目前有315个高校）（其中81个有效），提供一个校园集聚地。
 
 非高校也可添加哟~
 
@@ -26,7 +26,7 @@
    **例: 哈佛大学 www.原神大学.com**
 
 
-## 高校名单（2026-12-16 22:40 UTC+8）
+## 高校名单（2026-12-17 18:14 UTC+8）
 
 
 状态说明：
@@ -43,6 +43,8 @@
 | 网站 | 大学 | 状态 |
 | --- | --- | --- |
 | [北美奶龙理工学院.com](https://www.北美奶龙理工学院.com) | Rensselaer Polytechnic Institute (RPI) | :white_check_mark: Meta Refresh |
+| [genshin-birmingham.uk](http://genshin-birmingham.uk/) | University of Birmingham | :question: 404 |
+| [伯明翰大学原神学院.top](http://伯明翰大学原神学院.top/) | University of Birmingham | :question: 404 |
 | [universityofgenshin.ca](http://universityofgenshin.ca/) | University of Ottawa | :white_check_mark: Redirect 301 |
 | [加拿大原神大专.com](http://加拿大原神大专.com) | University of Ottawa | :white_check_mark: Redirect 301 |
 | [美国奶龙大学.com](http://www.美国奶龙大学.com) | University of Wisconsin-Madison | :white_check_mark: Redirect 301 |
@@ -77,7 +79,6 @@
 | [canada-genshin-university.pages.dev/](http://canada-genshin-university.pages.dev/) | 滑铁卢大学 | :white_check_mark: Redirect 301 |
 | [原神学院.com](http://www.原神学院.com) | 黄淮学院 | :white_check_mark:  |
 | [吉林大学.com](https://吉林大学.com) | 吉林大学 | :white_check_mark:  |
-| [黑龙江原神大学.icu](http://黑龙江原神大学.icu) | 佳木斯大学 | :white_check_mark: CNAME |
 | [加州原神大学.com](https://加州原神大学.com) | 加州大学圣塔芭芭拉分校 | :white_check_mark: Redirect 301 |
 | [江西原神大学.com](http://www.江西原神大学.com) | 江西财经大学 | :white_check_mark: Redirect 301 |
 | [原神奶龙大学.com](https://原神奶龙大学.com) | 江西师范大学 | :white_check_mark: Redirect 302 |
@@ -120,11 +121,9 @@
 | [中国原神大学.online](https://中国原神大学.online) | 中国社会科学院大学 | :white_check_mark: Redirect 301 |
 | [沈阳原神大学.hongbot.icu](http://沈阳原神大学.hongbot.icu) | 中国医科大学 | :white_check_mark: Redirect 301 |
 | [中国原神大学.com](http://中国原神大学.com) | 中国原神大学 | :white_check_mark: Redirect 301 |
-| [原神启动.com](https://www.原神启动.com) | 中南林业科技大学 | :white_check_mark: Redirect 301 |
+| [原神启动.com](https://原神启动.com) | 中南林业科技大学 | :white_check_mark: Redirect 301 |
 | [中原原神大学.top](https://中原原神大学.top) | 中原工学院 | :white_check_mark: Redirect 301 |
 | [加拿大原神大学.com](http://加拿大原神大学.com) | Simon Fraser University | :x: NXDOMAIN |
-| [genshin-birmingham.uk](http://genshin-birmingham.uk/) | University of Birmingham | :x: 404 |
-| [伯明翰大学原神学院.top](http://伯明翰大学原神学院.top/) | University of Birmingham | :x: 404 |
 | [universityofgenshin.com](http://www.universityofgenshin.com) | University of Melbourne | :x: NXDOMAIN |
 | [澳洲原神大学.com](https://澳洲原神大学.com) | University of Melbourne | :x: NXDOMAIN |
 | [ugensh.in](https://ugensh.in) | University of Sydney | :x: NXDOMAIN |
@@ -212,6 +211,7 @@
 | [中国原神大专.top](http://中国原神大专.top) | 淮阴师范学院 | :x: NXDOMAIN |
 | [东北原神大学.com](http://www.东北原神大学.com) | 吉林大学 | :x: Connection error |
 | [广东原神公益大学.com](http://www.广东原神公益大学.com) | 暨南大学 | :x: NXDOMAIN |
+| [黑龙江原神大学.icu](http://黑龙江原神大学.icu) | 佳木斯大学 | :x: Connection error |
 | [嘉兴第一原神中学.com](https://www.嘉兴第一原神中学.com) | 嘉兴市第一中学 | :x: NXDOMAIN |
 | [加州原神工业大学.club](https://加州原神工业大学.club) | 加州大学伯克利分校 | :x: NXDOMAIN |
 | [加利福尼亚原神大学.com](http://www.加利福尼亚原神大学.com) | 加州大学圣克鲁兹分校 | :x: NXDOMAIN |
